@@ -3,7 +3,7 @@
  * Swap the placeholder links and contact info below before launching.
  */
 export const ASSETS = {
-  logo: '/assets/aistudio/odo-app-icon_9bb49543.png',
+  logo: '/assets/icon/odo-app-icon.png',
 } as const;
 
 export const SITE_CONFIG = {
