@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Odo Notes — A quiet space for thoughts to connect.</title>
+    <meta
+      name="description"
+      content="A quiet place to write, organize, and connect your notes on your computer. Simple, private, and free to try during the beta."
+    />
+    <meta property="og:title" content="Odo Notes — A quiet space for thoughts to connect." />
+    <meta
+      property="og:description"
+      content="A quiet place to write, organize, and connect your notes on your computer. Download Odo Notes for free during the beta."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/aistudio/odo-app-icon_9bb49543.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F4F2EE" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#08080A" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/odo-app-icon_9bb49543.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/odo-app-icon_9bb49543.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('odo-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'dark' || stored === 'light' ? stored : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
